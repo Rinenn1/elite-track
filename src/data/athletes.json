@@ -1,0 +1,893 @@
+[
+  {
+    "id": "usain-bolt",
+    "slug": "usain-bolt",
+    "name": "Usain St. Leo Bolt",
+    "nickname": "Lightning Bolt",
+    "photo": "/images/athletes/usain-bolt.jpg",
+    "dateOfBirth": "1986-08-21",
+    "placeOfBirth": "Sherwood Content, Trelawny Parish, Jamaica",
+    "nationality": "Jamaican",
+    "countryCode": "JM",
+    "height": { "cm": 195, "ft": "6'5\"" },
+    "weight": { "kg": 94, "lbs": 207 },
+    "sport": "Track & Field",
+    "events": ["100m", "200m", "4x100m Relay"],
+    "status": "retired",
+    "retiredYear": 2017,
+    "coach": "Glen Mills",
+    "club": "Racers Track Club",
+    "social": {
+      "instagram": "https://instagram.com/usainbolt",
+      "twitter": "https://twitter.com/usainbolt",
+      "wikipedia": "https://en.wikipedia.org/wiki/Usain_Bolt"
+    },
+    "bio": "Usain St. Leo Bolt is a retired Jamaican sprinter widely regarded as the greatest sprinter of all time. He grew up in rural Trelawny parish playing cricket and football before his school cricket coach steered him to athletics. Coached by Pablo McNeil and later Glen Mills, he became the youngest male World Junior champion ever at age 15 in 2002. He holds the world records for the 100m (9.58s) and 200m (19.19s), both set at the 2009 Berlin World Championships, and is the only sprinter to win Olympic 100m and 200m titles at three consecutive Games (2008, 2012, 2016). He is an eight-time Olympic gold medalist and an eleven-time World Champion. Bolt retired from competitive athletics after the 2017 World Championships in London.",
+    "worldRecords": [
+      {
+        "event": "100m",
+        "record": "9.58s",
+        "date": "2009-08-16",
+        "location": "Berlin, Germany",
+        "competition": "2009 World Championships",
+        "status": "current"
+      },
+      {
+        "event": "200m",
+        "record": "19.19s",
+        "date": "2009-08-20",
+        "location": "Berlin, Germany",
+        "competition": "2009 World Championships",
+        "status": "current"
+      },
+      {
+        "event": "4x100m Relay",
+        "record": "36.84s",
+        "date": "2012-08-11",
+        "location": "London, Great Britain",
+        "competition": "2012 London Olympics",
+        "status": "current"
+      }
+    ],
+    "awards": [
+      { "year": 2008, "title": "Olympic Gold Medal", "event": "100m", "competition": "2008 Beijing Olympics", "location": "Beijing, China", "category": "olympic" },
+      { "year": 2008, "title": "Olympic Gold Medal", "event": "200m", "competition": "2008 Beijing Olympics", "location": "Beijing, China", "category": "olympic" },
+      { "year": 2012, "title": "Olympic Gold Medal", "event": "100m", "competition": "2012 London Olympics", "location": "London, Great Britain", "category": "olympic" },
+      { "year": 2012, "title": "Olympic Gold Medal", "event": "200m", "competition": "2012 London Olympics", "location": "London, Great Britain", "category": "olympic" },
+      { "year": 2012, "title": "Olympic Gold Medal", "event": "4x100m Relay", "competition": "2012 London Olympics", "location": "London, Great Britain", "category": "olympic" },
+      { "year": 2016, "title": "Olympic Gold Medal", "event": "100m", "competition": "2016 Rio Olympics", "location": "Rio de Janeiro, Brazil", "category": "olympic" },
+      { "year": 2016, "title": "Olympic Gold Medal", "event": "200m", "competition": "2016 Rio Olympics", "location": "Rio de Janeiro, Brazil", "category": "olympic" },
+      { "year": 2016, "title": "Olympic Gold Medal", "event": "4x100m Relay", "competition": "2016 Rio Olympics", "location": "Rio de Janeiro, Brazil", "category": "olympic" },
+      { "year": 2009, "title": "World Championship Gold (100m, 200m, 4x100m)", "competition": "2009 World Championships", "location": "Berlin, Germany", "category": "world-championship" },
+      { "year": 2013, "title": "World Championship Gold (100m, 200m, 4x100m)", "competition": "2013 World Championships", "location": "Moscow, Russia", "category": "world-championship" },
+      { "year": 2015, "title": "World Championship Gold (100m, 200m, 4x100m)", "competition": "2015 World Championships", "location": "Beijing, China", "category": "world-championship" },
+      { "year": 2010, "title": "Laureus World Sportsman of the Year", "category": "honor" },
+      { "year": 2013, "title": "Laureus World Sportsman of the Year", "category": "honor" },
+      { "year": 2017, "title": "Laureus World Sportsman of the Year", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicGolds": 8,
+      "worldChampionshipGolds": 11,
+      "personalBests": {
+        "100m": "9.58s",
+        "200m": "19.19s",
+        "400m": "45.28s"
+      }
+    },
+    "competitionHistory": [
+      { "year": 2008, "competition": "Beijing Olympics", "event": "100m", "result": "9.69s", "place": 1, "medal": "gold" },
+      { "year": 2008, "competition": "Beijing Olympics", "event": "200m", "result": "19.30s", "place": 1, "medal": "gold" },
+      { "year": 2009, "competition": "Berlin World Championships", "event": "100m", "result": "9.58s WR", "place": 1, "medal": "gold" },
+      { "year": 2009, "competition": "Berlin World Championships", "event": "200m", "result": "19.19s WR", "place": 1, "medal": "gold" },
+      { "year": 2012, "competition": "London Olympics", "event": "100m", "result": "9.63s OR", "place": 1, "medal": "gold" },
+      { "year": 2012, "competition": "London Olympics", "event": "200m", "result": "19.32s", "place": 1, "medal": "gold" },
+      { "year": 2016, "competition": "Rio Olympics", "event": "100m", "result": "9.81s", "place": 1, "medal": "gold" },
+      { "year": 2016, "competition": "Rio Olympics", "event": "200m", "result": "19.78s", "place": 1, "medal": "gold" },
+      { "year": 2017, "competition": "London World Championships", "event": "100m", "result": "9.95s", "place": 3, "medal": "bronze" }
+    ]
+  },
+  {
+    "id": "florence-griffith-joyner",
+    "slug": "florence-griffith-joyner",
+    "name": "Florence Delorez Griffith-Joyner",
+    "nickname": "Flo-Jo",
+    "photo": "/images/athletes/florence-griffith-joyner.jpg",
+    "dateOfBirth": "1959-12-21",
+    "placeOfBirth": "Los Angeles, California, United States",
+    "dateOfDeath": "1998-09-21",
+    "causeOfDeath": "Suffocation due to an epileptic seizure during sleep",
+    "nationality": "American",
+    "countryCode": "US",
+    "height": { "cm": 170, "ft": "5'7\"" },
+    "weight": { "kg": 59, "lbs": 130 },
+    "sport": "Track & Field",
+    "events": ["100m", "200m", "4x100m Relay", "4x400m Relay"],
+    "status": "deceased",
+    "retiredYear": 1989,
+    "coach": "Bob Kersee (early career); Al Joyner (1988 Olympics)",
+    "club": "UCLA Track Club / FloJo International Track Club",
+    "social": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Florence_Griffith_Joyner"
+    },
+    "bio": "Florence Delorez Griffith-Joyner, known as Flo-Jo, was an American sprinter widely considered the fastest woman of all time. The seventh of eleven children, she grew up in the Jordan Downs housing project in Watts and began running at age seven. Discovered by coach Bob Kersee while working as a bank teller, she attended Cal State Northridge and UCLA, graduating in 1983. She won silver in the 200m at the 1984 Los Angeles Olympics, then dominated the 1988 Seoul Olympics with three golds and one silver, setting still-standing world records of 10.49s in the 100m and 21.34s in the 200m. Famous for her flamboyant racing suits and long, painted fingernails, she retired abruptly in February 1989. She died in 1998 at age 38 from a seizure caused by a congenital brain abnormality. Her records remain the longest-standing in women's sprinting.",
+    "worldRecords": [
+      {
+        "event": "100m",
+        "record": "10.49s",
+        "date": "1988-07-16",
+        "location": "Indianapolis, USA",
+        "competition": "1988 US Olympic Trials",
+        "status": "current"
+      },
+      {
+        "event": "200m",
+        "record": "21.34s",
+        "date": "1988-09-29",
+        "location": "Seoul, South Korea",
+        "competition": "1988 Seoul Olympics",
+        "status": "current"
+      }
+    ],
+    "awards": [
+      { "year": 1984, "title": "Olympic Silver Medal", "event": "200m", "competition": "1984 Los Angeles Olympics", "location": "Los Angeles, USA", "category": "olympic" },
+      { "year": 1988, "title": "Olympic Gold Medal", "event": "100m", "competition": "1988 Seoul Olympics", "location": "Seoul, South Korea", "category": "olympic" },
+      { "year": 1988, "title": "Olympic Gold Medal", "event": "200m", "competition": "1988 Seoul Olympics", "location": "Seoul, South Korea", "category": "olympic" },
+      { "year": 1988, "title": "Olympic Gold Medal", "event": "4x100m Relay", "competition": "1988 Seoul Olympics", "location": "Seoul, South Korea", "category": "olympic" },
+      { "year": 1988, "title": "Olympic Silver Medal", "event": "4x400m Relay", "competition": "1988 Seoul Olympics", "location": "Seoul, South Korea", "category": "olympic" },
+      { "year": 1987, "title": "World Championship Gold (4x100m Relay)", "competition": "1987 Rome World Championships", "location": "Rome, Italy", "category": "world-championship" },
+      { "year": 1987, "title": "World Championship Silver (200m)", "competition": "1987 Rome World Championships", "location": "Rome, Italy", "category": "world-championship" },
+      { "year": 1988, "title": "James E. Sullivan Award (top US amateur athlete)", "category": "honor" },
+      { "year": 1988, "title": "Associated Press Female Athlete of the Year", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicGolds": 3,
+      "olympicSilvers": 2,
+      "worldChampionshipGolds": 1,
+      "personalBests": {
+        "100m": "10.49s",
+        "200m": "21.34s",
+        "400m": "50.86s"
+      }
+    },
+    "competitionHistory": [
+      { "year": 1984, "competition": "Los Angeles Olympics", "event": "200m", "result": "22.04s", "place": 2, "medal": "silver" },
+      { "year": 1987, "competition": "Rome World Championships", "event": "200m", "result": "21.96s", "place": 2, "medal": "silver" },
+      { "year": 1988, "competition": "US Olympic Trials", "event": "100m", "result": "10.49s WR", "place": 1, "medal": "gold" },
+      { "year": 1988, "competition": "Seoul Olympics", "event": "100m", "result": "10.54s (wind-aided)", "place": 1, "medal": "gold" },
+      { "year": 1988, "competition": "Seoul Olympics", "event": "200m", "result": "21.34s WR", "place": 1, "medal": "gold" },
+      { "year": 1988, "competition": "Seoul Olympics", "event": "4x100m Relay", "result": "41.98s", "place": 1, "medal": "gold" },
+      { "year": 1988, "competition": "Seoul Olympics", "event": "4x400m Relay", "result": "3:15.51", "place": 2, "medal": "silver" }
+    ]
+  },
+  {
+    "id": "hicham-el-guerrouj",
+    "slug": "hicham-el-guerrouj",
+    "name": "Hicham El Guerrouj",
+    "nickname": "King of the Mile",
+    "photo": "/images/athletes/hicham-el-guerrouj.jpg",
+    "dateOfBirth": "1974-09-14",
+    "placeOfBirth": "Berkane, Morocco",
+    "nationality": "Moroccan",
+    "countryCode": "MA",
+    "height": { "cm": 176, "ft": "5'9\"" },
+    "weight": { "kg": 58, "lbs": 128 },
+    "sport": "Track & Field",
+    "events": ["1500m", "Mile", "5000m"],
+    "status": "retired",
+    "retiredYear": 2006,
+    "coach": "Abdelkader Kada",
+    "club": "Royal Moroccan Athletics Federation",
+    "social": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj"
+    },
+    "bio": "Hicham El Guerrouj is a retired Moroccan middle-distance runner widely regarded as the greatest miler in history. Born in Berkane, he was inspired by countryman Said Aouita to take up running as a teenager. After a heartbreaking fall in the 1500m final at the 1996 Atlanta Olympics, he dominated the event for nearly a decade, winning four consecutive World Championship golds (1997, 1999, 2001, 2003). He set the still-standing 1500m world record of 3:26.00 in Rome in 1998 and the mile world record of 3:43.13 in 1999. Over a nine-year period he won 83 of 86 finals at 1500m and the mile. He won double Olympic gold in the 1500m and 5000m at the 2004 Athens Games, becoming the first man since Paavo Nurmi in 1924 to achieve that feat. Named IAAF World Athlete of the Year three consecutive times (2001-2003), he retired in 2006 and serves as a UNICEF Goodwill Ambassador.",
+    "worldRecords": [
+      {
+        "event": "1500m",
+        "record": "3:26.00",
+        "date": "1998-07-14",
+        "location": "Rome, Italy",
+        "competition": "Golden Gala",
+        "status": "current"
+      },
+      {
+        "event": "Mile",
+        "record": "3:43.13",
+        "date": "1999-07-07",
+        "location": "Rome, Italy",
+        "competition": "Golden Gala",
+        "status": "current"
+      },
+      {
+        "event": "2000m",
+        "record": "4:44.79",
+        "date": "1999-09-07",
+        "location": "Berlin, Germany",
+        "competition": "ISTAF Berlin",
+        "status": "former (broken by Jakob Ingebrigtsen, 2023)"
+      },
+      {
+        "event": "1500m Indoor",
+        "record": "3:31.18",
+        "date": "1997-02-02",
+        "location": "Stuttgart, Germany",
+        "competition": "Indoor meeting",
+        "status": "former"
+      }
+    ],
+    "awards": [
+      { "year": 2000, "title": "Olympic Silver Medal", "event": "1500m", "competition": "2000 Sydney Olympics", "location": "Sydney, Australia", "category": "olympic" },
+      { "year": 2004, "title": "Olympic Gold Medal", "event": "1500m", "competition": "2004 Athens Olympics", "location": "Athens, Greece", "category": "olympic" },
+      { "year": 2004, "title": "Olympic Gold Medal", "event": "5000m", "competition": "2004 Athens Olympics", "location": "Athens, Greece", "category": "olympic" },
+      { "year": 1995, "title": "World Championship Silver (1500m)", "competition": "1995 World Championships", "location": "Gothenburg, Sweden", "category": "world-championship" },
+      { "year": 1997, "title": "World Championship Gold (1500m)", "competition": "1997 World Championships", "location": "Athens, Greece", "category": "world-championship" },
+      { "year": 1999, "title": "World Championship Gold (1500m)", "competition": "1999 World Championships", "location": "Seville, Spain", "category": "world-championship" },
+      { "year": 2001, "title": "World Championship Gold (1500m)", "competition": "2001 World Championships", "location": "Edmonton, Canada", "category": "world-championship" },
+      { "year": 2003, "title": "World Championship Gold (1500m)", "competition": "2003 World Championships", "location": "Paris, France", "category": "world-championship" },
+      { "year": 2003, "title": "World Championship Silver (5000m)", "competition": "2003 World Championships", "location": "Paris, France", "category": "world-championship" },
+      { "year": 2001, "title": "IAAF World Athlete of the Year", "category": "honor" },
+      { "year": 2002, "title": "IAAF World Athlete of the Year", "category": "honor" },
+      { "year": 2003, "title": "IAAF World Athlete of the Year", "category": "honor" },
+      { "year": 2004, "title": "Prince of Asturias Award for Sports", "category": "honor" },
+      { "year": 2014, "title": "Inducted into IAAF Hall of Fame", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicGolds": 2,
+      "olympicSilvers": 1,
+      "worldChampionshipGolds": 4,
+      "worldChampionshipSilvers": 2,
+      "personalBests": {
+        "1500m": "3:26.00",
+        "Mile": "3:43.13",
+        "2000m": "4:44.79",
+        "5000m": "12:50.24"
+      }
+    },
+    "competitionHistory": [
+      { "year": 1996, "competition": "Atlanta Olympics", "event": "1500m", "result": "Fell during race", "place": 12, "medal": null },
+      { "year": 1997, "competition": "Athens World Championships", "event": "1500m", "result": "3:35.83", "place": 1, "medal": "gold" },
+      { "year": 1998, "competition": "Golden Gala Rome", "event": "1500m", "result": "3:26.00 WR", "place": 1, "medal": null },
+      { "year": 1999, "competition": "Seville World Championships", "event": "1500m", "result": "3:27.65", "place": 1, "medal": "gold" },
+      { "year": 2000, "competition": "Sydney Olympics", "event": "1500m", "result": "3:32.32", "place": 2, "medal": "silver" },
+      { "year": 2001, "competition": "Edmonton World Championships", "event": "1500m", "result": "3:30.68", "place": 1, "medal": "gold" },
+      { "year": 2003, "competition": "Paris World Championships", "event": "1500m", "result": "3:31.77", "place": 1, "medal": "gold" },
+      { "year": 2004, "competition": "Athens Olympics", "event": "1500m", "result": "3:34.18", "place": 1, "medal": "gold" },
+      { "year": 2004, "competition": "Athens Olympics", "event": "5000m", "result": "13:14.39", "place": 1, "medal": "gold" }
+    ]
+  },
+  {
+    "id": "joshua-cheptegei",
+    "slug": "joshua-cheptegei",
+    "name": "Joshua Kiprui Cheptegei",
+    "nickname": null,
+    "photo": "/images/athletes/joshua-cheptegei.jpg",
+    "dateOfBirth": "1996-09-12",
+    "placeOfBirth": "Kapsewui, Kapchorwa District, Uganda",
+    "nationality": "Ugandan",
+    "countryCode": "UG",
+    "height": { "cm": 183, "ft": "6'0\"" },
+    "weight": { "kg": 61, "lbs": 134 },
+    "sport": "Track & Field",
+    "events": ["5000m", "10000m", "Marathon", "Cross Country"],
+    "status": "active",
+    "retiredYear": null,
+    "coach": "Addy Ruiter",
+    "club": "NN Running Team",
+    "social": {
+      "instagram": "https://instagram.com/joshuacheptegei",
+      "twitter": "https://twitter.com/joshuacheptegei",
+      "wikipedia": "https://en.wikipedia.org/wiki/Joshua_Cheptegei"
+    },
+    "bio": "Joshua Kiprui Cheptegei is a Ugandan long-distance runner and the current world record holder in both the 5000m (12:35.36) and 10000m (26:11.00). Born in Kapsewui village in the Kapchorwa District of eastern Uganda, he initially played football and tried jumping events before switching to running. He has been coached by Dutchman Addy Ruiter since 2015 and competes for the NN Running Team. He first gained global attention with a heartbreak finish at the 2017 World Cross Country Championships, then went on to win World Championship gold in the 10000m in 2019, 2022, and 2023. In 2020 he broke four world records (5km road, 10km road, 5000m track, 10000m track) within a year. He won 5000m gold and 10000m silver at the Tokyo 2020 Olympics, and 10000m gold at Paris 2024 with an Olympic record of 26:43.14. He is also a Uganda Police officer and made his marathon debut in Amsterdam 2025 (2:04:50).",
+    "worldRecords": [
+      {
+        "event": "5000m",
+        "record": "12:35.36",
+        "date": "2020-08-14",
+        "location": "Monaco",
+        "competition": "Diamond League Monaco",
+        "status": "current"
+      },
+      {
+        "event": "10000m",
+        "record": "26:11.00",
+        "date": "2020-10-07",
+        "location": "Valencia, Spain",
+        "competition": "NN Valencia World Record Day",
+        "status": "current"
+      },
+      {
+        "event": "5km Road",
+        "record": "12:51",
+        "date": "2020-02-16",
+        "location": "Monaco",
+        "competition": "Monaco 5km",
+        "status": "former"
+      },
+      {
+        "event": "10km Road",
+        "record": "26:38",
+        "date": "2019-12-01",
+        "location": "Valencia, Spain",
+        "competition": "Valencia 10K",
+        "status": "former"
+      },
+      {
+        "event": "15km Road",
+        "record": "41:05",
+        "date": "2018-11-18",
+        "location": "Nijmegen, Netherlands",
+        "competition": "Zevenheuvelenloop",
+        "status": "former"
+      }
+    ],
+    "awards": [
+      { "year": 2020, "title": "Olympic Gold Medal", "event": "5000m", "competition": "Tokyo 2020 Olympics", "location": "Tokyo, Japan", "category": "olympic" },
+      { "year": 2020, "title": "Olympic Silver Medal", "event": "10000m", "competition": "Tokyo 2020 Olympics", "location": "Tokyo, Japan", "category": "olympic" },
+      { "year": 2024, "title": "Olympic Gold Medal", "event": "10000m", "competition": "Paris 2024 Olympics", "location": "Paris, France", "category": "olympic" },
+      { "year": 2019, "title": "World Championship Gold (10000m)", "competition": "2019 World Championships", "location": "Doha, Qatar", "category": "world-championship" },
+      { "year": 2022, "title": "World Championship Gold (10000m)", "competition": "2022 World Championships", "location": "Eugene, USA", "category": "world-championship" },
+      { "year": 2023, "title": "World Championship Gold (10000m)", "competition": "2023 World Championships", "location": "Budapest, Hungary", "category": "world-championship" },
+      { "year": 2017, "title": "World Championship Silver (10000m)", "competition": "2017 World Championships", "location": "London, GBR", "category": "world-championship" },
+      { "year": 2018, "title": "Commonwealth Games Gold (5000m, 10000m)", "competition": "Gold Coast Commonwealth Games", "location": "Gold Coast, AUS", "category": "commonwealth" },
+      { "year": 2019, "title": "World Cross Country Championships Gold", "competition": "2019 WXC", "location": "Aarhus, Denmark", "category": "world-championship" },
+      { "year": 2020, "title": "World Athletics Male Athlete of the Year", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicGolds": 2,
+      "olympicSilvers": 1,
+      "worldChampionshipGolds": 3,
+      "worldChampionshipSilvers": 1,
+      "personalBests": {
+        "1500m": "3:37.36",
+        "3000m": "7:33.24",
+        "5000m": "12:35.36",
+        "10000m": "26:11.00",
+        "Half Marathon": "59:21",
+        "Marathon": "2:04:50"
+      }
+    },
+    "competitionHistory": [
+      { "year": 2016, "competition": "Rio Olympics", "event": "10000m", "result": "27:10.06", "place": 6, "medal": null },
+      { "year": 2017, "competition": "London World Championships", "event": "10000m", "result": "26:49.94", "place": 2, "medal": "silver" },
+      { "year": 2019, "competition": "Doha World Championships", "event": "10000m", "result": "26:48.36", "place": 1, "medal": "gold" },
+      { "year": 2020, "competition": "Diamond League Monaco", "event": "5000m", "result": "12:35.36 WR", "place": 1, "medal": null },
+      { "year": 2020, "competition": "NN Valencia WR Day", "event": "10000m", "result": "26:11.00 WR", "place": 1, "medal": null },
+      { "year": 2021, "competition": "Tokyo Olympics", "event": "5000m", "result": "12:58.15", "place": 1, "medal": "gold" },
+      { "year": 2021, "competition": "Tokyo Olympics", "event": "10000m", "result": "27:43.63", "place": 2, "medal": "silver" },
+      { "year": 2022, "competition": "Eugene World Championships", "event": "10000m", "result": "27:27.43", "place": 1, "medal": "gold" },
+      { "year": 2023, "competition": "Budapest World Championships", "event": "10000m", "result": "27:51.42", "place": 1, "medal": "gold" },
+      { "year": 2024, "competition": "Paris Olympics", "event": "10000m", "result": "26:43.14 OR", "place": 1, "medal": "gold" },
+      { "year": 2025, "competition": "Amsterdam Marathon (debut)", "event": "Marathon", "result": "2:04:50", "place": null, "medal": null }
+    ]
+  },
+  {
+    "id": "kelvin-kiptum",
+    "slug": "kelvin-kiptum",
+    "name": "Kelvin Kiptum Cheruiyot",
+    "nickname": null,
+    "photo": "/images/athletes/kelvin-kiptum.jpg",
+    "dateOfBirth": "1999-12-02",
+    "placeOfBirth": "Chepsamo village, Chepkorio, Elgeyo-Marakwet County, Kenya",
+    "dateOfDeath": "2024-02-11",
+    "causeOfDeath": "Road traffic accident on the Eldoret-Kaptagat road, Kenya. Died alongside his coach Gervais Hakizimana.",
+    "nationality": "Kenyan",
+    "countryCode": "KE",
+    "height": { "cm": 178, "ft": "5'10\"" },
+    "weight": { "kg": 60, "lbs": 132 },
+    "sport": "Track & Field",
+    "events": ["Marathon", "Half Marathon"],
+    "status": "deceased",
+    "retiredYear": null,
+    "coach": "Gervais Hakizimana (deceased same accident)",
+    "club": "Self-coached early career; later managed by Golazo",
+    "social": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Kelvin_Kiptum"
+    },
+    "bio": "Kelvin Kiptum Cheruiyot was a Kenyan long-distance runner who held the marathon world record at the time of his death. Born in Chepsamo village in Chepkorio, in Kenya's high-altitude Rift Valley running heartland, he grew up herding cattle on his family's farm and began running at age 13 by following older athletes during their training. Self-coached for years before formally working with Rwandan coach Gervais Hakizimana from 2020, he had a meteoric rise: he won all three marathons he ever ran. His debut at Valencia 2022 (2:01:53) was the fastest marathon debut in history. He won London 2023 in a course record of 2:01:25, then smashed the world record at Chicago 2023 with 2:00:35, taking 34 seconds off Eliud Kipchoge's previous mark. Named 2023 World Athlete of the Year for out-of-stadia events, he was scheduled to run Rotterdam in April 2024 in an attempt to break the 2-hour barrier when he and his coach died in a car crash on 11 February 2024.",
+    "worldRecords": [
+      {
+        "event": "Marathon",
+        "record": "2:00:35",
+        "date": "2023-10-08",
+        "location": "Chicago, USA",
+        "competition": "2023 Chicago Marathon",
+        "status": "current"
+      }
+    ],
+    "awards": [
+      { "year": 2023, "title": "World Marathon Majors – Chicago Marathon Champion", "competition": "2023 Chicago Marathon", "location": "Chicago, USA", "category": "marathon-major" },
+      { "year": 2023, "title": "World Marathon Majors – London Marathon Champion (course record 2:01:25)", "competition": "2023 London Marathon", "location": "London, GBR", "category": "marathon-major" },
+      { "year": 2022, "title": "Valencia Marathon Champion (debut, 2:01:53 — fastest debut in history)", "competition": "2022 Valencia Marathon", "location": "Valencia, Spain", "category": "marathon" },
+      { "year": 2023, "title": "World Athletics Male Athlete of the Year – Out-of-stadia", "category": "honor" }
+    ],
+    "careerStats": {
+      "marathonsRun": 3,
+      "marathonsWon": 3,
+      "personalBests": {
+        "Half Marathon": "58:42",
+        "Marathon": "2:00:35"
+      }
+    },
+    "competitionHistory": [
+      { "year": 2019, "competition": "Lisbon Half Marathon (international debut)", "event": "Half Marathon", "result": "59:54", "place": 5, "medal": null },
+      { "year": 2020, "competition": "Valencia Half Marathon", "event": "Half Marathon", "result": "58:42", "place": 6, "medal": null },
+      { "year": 2022, "competition": "Valencia Marathon (marathon debut)", "event": "Marathon", "result": "2:01:53", "place": 1, "medal": "gold" },
+      { "year": 2023, "competition": "London Marathon", "event": "Marathon", "result": "2:01:25 (course record)", "place": 1, "medal": "gold" },
+      { "year": 2023, "competition": "Chicago Marathon", "event": "Marathon", "result": "2:00:35 WR", "place": 1, "medal": "gold" }
+    ]
+  },
+  {
+    "id": "javier-sotomayor",
+    "slug": "javier-sotomayor",
+    "name": "Javier Sotomayor Sanabria",
+    "nickname": "Soto",
+    "photo": "/images/athletes/javier-sotomayor.jpg",
+    "dateOfBirth": "1967-10-13",
+    "placeOfBirth": "Limonar, Matanzas Province, Cuba",
+    "nationality": "Cuban",
+    "countryCode": "CU",
+    "height": { "cm": 195, "ft": "6'5\"" },
+    "weight": { "kg": 82, "lbs": 181 },
+    "sport": "Track & Field",
+    "events": ["High Jump"],
+    "status": "retired",
+    "retiredYear": 2001,
+    "coach": "Jose Godoy",
+    "club": "Cuban Athletics Federation",
+    "social": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Javier_Sotomayor"
+    },
+    "bio": "Javier Sotomayor Sanabria is a retired Cuban high jumper widely regarded as the best in history. Originally identified as a basketball prospect because of his height, he was redirected to high jump at age 14. He set the junior world record of 2.33m at age 16. He is the only person ever to clear 8 feet (2.44m) — and he did it twice. His outdoor world record of 2.45m, set in Salamanca on 27 July 1993, has now stood for over 32 years. He also holds the indoor world record at 2.43m (Budapest, 1989). Cuban boycotts denied him chances at the 1984 and 1988 Olympics; he won gold at Barcelona 1992 and silver at Sydney 2000. He is a two-time outdoor World Champion (1993, 1997), four-time World Indoor Champion, and three-time Pan American Games champion. He was suspended in 1999 after testing positive for cocaine at the Pan American Games but the ban was reduced. He retired in 2001 and works with the Cuban Athletics Federation.",
+    "worldRecords": [
+      {
+        "event": "High Jump (outdoor)",
+        "record": "2.45m",
+        "date": "1993-07-27",
+        "location": "Salamanca, Spain",
+        "competition": "Salamanca meet",
+        "status": "current"
+      },
+      {
+        "event": "High Jump (indoor)",
+        "record": "2.43m",
+        "date": "1989-03-04",
+        "location": "Budapest, Hungary",
+        "competition": "Indoor meet",
+        "status": "current"
+      },
+      {
+        "event": "High Jump (junior world record)",
+        "record": "2.33m",
+        "date": "1984-05-19",
+        "location": "Havana, Cuba",
+        "competition": "Junior meet",
+        "status": "current (still standing)"
+      }
+    ],
+    "awards": [
+      { "year": 1992, "title": "Olympic Gold Medal", "event": "High Jump", "competition": "1992 Barcelona Olympics", "location": "Barcelona, Spain", "category": "olympic" },
+      { "year": 2000, "title": "Olympic Silver Medal", "event": "High Jump", "competition": "2000 Sydney Olympics", "location": "Sydney, Australia", "category": "olympic" },
+      { "year": 1993, "title": "World Championship Gold", "competition": "1993 World Championships", "location": "Stuttgart, Germany", "category": "world-championship" },
+      { "year": 1997, "title": "World Championship Gold", "competition": "1997 World Championships", "location": "Athens, Greece", "category": "world-championship" },
+      { "year": 1991, "title": "World Championship Silver", "competition": "1991 World Championships", "location": "Tokyo, Japan", "category": "world-championship" },
+      { "year": 1995, "title": "World Championship Silver", "competition": "1995 World Championships", "location": "Gothenburg, Sweden", "category": "world-championship" },
+      { "year": 1989, "title": "World Indoor Championship Gold", "category": "world-indoor" },
+      { "year": 1993, "title": "World Indoor Championship Gold", "category": "world-indoor" },
+      { "year": 1995, "title": "World Indoor Championship Gold", "category": "world-indoor" },
+      { "year": 1999, "title": "World Indoor Championship Gold", "category": "world-indoor" },
+      { "year": 1987, "title": "Pan American Games Gold", "category": "regional" },
+      { "year": 1991, "title": "Pan American Games Gold", "category": "regional" },
+      { "year": 1995, "title": "Pan American Games Gold", "category": "regional" },
+      { "year": 1993, "title": "Prince of Asturias Award for Sports", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicGolds": 1,
+      "olympicSilvers": 1,
+      "worldChampionshipGolds": 2,
+      "worldIndoorGolds": 4,
+      "worldRecordsSet": 5,
+      "personalBests": {
+        "High Jump": "2.45m",
+        "High Jump Indoor": "2.43m"
+      }
+    },
+    "competitionHistory": [
+      { "year": 1988, "competition": "Salamanca", "event": "High Jump", "result": "2.43m WR", "place": 1, "medal": null },
+      { "year": 1989, "competition": "San Juan", "event": "High Jump", "result": "2.44m WR", "place": 1, "medal": null },
+      { "year": 1992, "competition": "Barcelona Olympics", "event": "High Jump", "result": "2.34m", "place": 1, "medal": "gold" },
+      { "year": 1993, "competition": "Salamanca", "event": "High Jump", "result": "2.45m WR", "place": 1, "medal": null },
+      { "year": 1993, "competition": "Stuttgart World Championships", "event": "High Jump", "result": "2.40m", "place": 1, "medal": "gold" },
+      { "year": 1997, "competition": "Athens World Championships", "event": "High Jump", "result": "2.37m", "place": 1, "medal": "gold" },
+      { "year": 2000, "competition": "Sydney Olympics", "event": "High Jump", "result": "2.32m", "place": 2, "medal": "silver" }
+    ]
+  },
+  {
+    "id": "armand-duplantis",
+    "slug": "armand-duplantis",
+    "name": "Armand Gustav Duplantis",
+    "nickname": "Mondo",
+    "photo": "/images/athletes/armand-duplantis.jpg",
+    "dateOfBirth": "1999-11-10",
+    "placeOfBirth": "Lafayette, Louisiana, United States",
+    "nationality": "Swedish",
+    "countryCode": "SE",
+    "height": { "cm": 181, "ft": "5'11\"" },
+    "weight": { "kg": 79, "lbs": 174 },
+    "sport": "Track & Field",
+    "events": ["Pole Vault"],
+    "status": "active",
+    "retiredYear": null,
+    "coach": "Greg Duplantis (father)",
+    "club": "Upsala IF (Sweden)",
+    "social": {
+      "instagram": "https://instagram.com/mondo_duplantis",
+      "twitter": "https://twitter.com/mondo_duplantis",
+      "wikipedia": "https://en.wikipedia.org/wiki/Armand_Duplantis"
+    },
+    "bio": "Armand 'Mondo' Duplantis is a Swedish-American pole vaulter regarded as the greatest in history. Born in Lafayette, Louisiana to American pole vaulter Greg Duplantis and Swedish heptathlete/long jumper Helena Hedlund, he opted to compete internationally for his mother's home country, Sweden. He set his first World U18 title in 2015 at age 15, won World U20 in 2018, and broke the senior world record for the first time in February 2020 indoors. He is a two-time Olympic champion (Tokyo 2020 with 6.02m, Paris 2024 with a then-WR 6.25m), three-time World Outdoor champion (2022, 2023, 2025) and three-time World Indoor champion (2022, 2024, 2025). As of March 2026 he had broken the world record 15 times, with his current mark standing at 6.31m set at the Mondo Classic in Uppsala on 12 March 2026. He is coached by his father.",
+    "worldRecords": [
+      {
+        "event": "Pole Vault",
+        "record": "6.31m",
+        "date": "2026-03-12",
+        "location": "Uppsala, Sweden",
+        "competition": "Mondo Classic (indoor)",
+        "status": "current"
+      },
+      {
+        "event": "Pole Vault (previous)",
+        "record": "6.30m",
+        "date": "2025-09-01",
+        "location": "Tokyo, Japan",
+        "competition": "2025 World Championships",
+        "status": "former"
+      },
+      {
+        "event": "Pole Vault (Olympic record)",
+        "record": "6.25m",
+        "date": "2024-08-05",
+        "location": "Paris, France",
+        "competition": "Paris 2024 Olympics",
+        "status": "former (WR at time; Olympic record still stands)"
+      }
+    ],
+    "awards": [
+      { "year": 2020, "title": "Olympic Gold Medal", "event": "Pole Vault", "competition": "Tokyo Olympics (held 2021)", "location": "Tokyo, Japan", "category": "olympic" },
+      { "year": 2024, "title": "Olympic Gold Medal", "event": "Pole Vault", "competition": "Paris 2024 Olympics", "location": "Paris, France", "category": "olympic" },
+      { "year": 2022, "title": "World Outdoor Championship Gold", "competition": "2022 World Championships", "location": "Eugene, USA", "category": "world-championship" },
+      { "year": 2023, "title": "World Outdoor Championship Gold", "competition": "2023 World Championships", "location": "Budapest, Hungary", "category": "world-championship" },
+      { "year": 2025, "title": "World Outdoor Championship Gold", "competition": "2025 World Championships", "location": "Tokyo, Japan", "category": "world-championship" },
+      { "year": 2022, "title": "World Indoor Championship Gold", "category": "world-indoor" },
+      { "year": 2024, "title": "World Indoor Championship Gold", "category": "world-indoor" },
+      { "year": 2025, "title": "World Indoor Championship Gold", "category": "world-indoor" },
+      { "year": 2024, "title": "Diamond League Final Winner", "category": "diamond-league" },
+      { "year": 2025, "title": "Diamond League Final Winner", "category": "diamond-league" }
+    ],
+    "careerStats": {
+      "olympicGolds": 2,
+      "worldChampionshipGolds": 3,
+      "worldIndoorGolds": 3,
+      "worldRecordsSet": 15,
+      "personalBests": {
+        "Pole Vault": "6.31m",
+        "Pole Vault Outdoor": "6.30m",
+        "100m": "10.37s",
+        "Long Jump": "7.15m"
+      }
+    },
+    "competitionHistory": [
+      { "year": 2018, "competition": "European Championships Berlin", "event": "Pole Vault", "result": "6.05m", "place": 1, "medal": "gold" },
+      { "year": 2020, "competition": "Glasgow Indoor", "event": "Pole Vault", "result": "6.18m WR", "place": 1, "medal": null },
+      { "year": 2021, "competition": "Tokyo Olympics", "event": "Pole Vault", "result": "6.02m", "place": 1, "medal": "gold" },
+      { "year": 2022, "competition": "Eugene World Championships", "event": "Pole Vault", "result": "6.21m WR", "place": 1, "medal": "gold" },
+      { "year": 2023, "competition": "Budapest World Championships", "event": "Pole Vault", "result": "6.10m", "place": 1, "medal": "gold" },
+      { "year": 2024, "competition": "Paris Olympics", "event": "Pole Vault", "result": "6.25m WR/OR", "place": 1, "medal": "gold" },
+      { "year": 2025, "competition": "Tokyo World Championships", "event": "Pole Vault", "result": "6.30m WR", "place": 1, "medal": "gold" },
+      { "year": 2026, "competition": "Mondo Classic (Uppsala)", "event": "Pole Vault", "result": "6.31m WR", "place": 1, "medal": null }
+    ]
+  },
+  {
+    "id": "mike-powell",
+    "slug": "mike-powell",
+    "name": "Michael Anthony Powell",
+    "nickname": null,
+    "photo": "/images/athletes/mike-powell.jpg",
+    "dateOfBirth": "1963-11-10",
+    "placeOfBirth": "Philadelphia, Pennsylvania, United States",
+    "nationality": "American",
+    "countryCode": "US",
+    "height": { "cm": 188, "ft": "6'2\"" },
+    "weight": { "kg": 80, "lbs": 176 },
+    "sport": "Track & Field",
+    "events": ["Long Jump"],
+    "status": "retired",
+    "retiredYear": 2001,
+    "coach": "Randy Huntington",
+    "club": "UCLA / UC Irvine alumni",
+    "social": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Mike_Powell_(long_jumper)"
+    },
+    "bio": "Mike Powell is an American retired long jumper who holds the world record of 8.95m (29 ft 4½ in), set on 30 August 1991 at the World Championships in Tokyo when he defeated Carl Lewis in what is widely called the greatest long jump competition ever. The leap broke Bob Beamon's iconic 23-year-old record from the 1968 Mexico City Olympics. Powell attended UC Irvine before transferring to UCLA. After college, working with coach Randy Huntington, he transformed his career, winning Olympic silver in 1988 and 1992 (both behind Lewis), gold at the 1991 and 1993 World Championships, and silver at the 1995 Worlds. He was a six-time US Outdoor Champion, won 34 consecutive competitions in 1993-94, and was named Sullivan Award winner and BBC Overseas Sports Personality of the Year in 1991. A frayed groin injury at the 1996 Atlanta Olympics ended his medal hopes. He retired in 1996, made a brief comeback in 2001, and later founded the Academy of Speed in Rancho Cucamonga, California.",
+    "worldRecords": [
+      {
+        "event": "Long Jump",
+        "record": "8.95m",
+        "date": "1991-08-30",
+        "location": "Tokyo, Japan",
+        "competition": "1991 World Championships",
+        "status": "current"
+      }
+    ],
+    "awards": [
+      { "year": 1988, "title": "Olympic Silver Medal", "event": "Long Jump", "competition": "1988 Seoul Olympics", "location": "Seoul, South Korea", "category": "olympic" },
+      { "year": 1992, "title": "Olympic Silver Medal", "event": "Long Jump", "competition": "1992 Barcelona Olympics", "location": "Barcelona, Spain", "category": "olympic" },
+      { "year": 1991, "title": "World Championship Gold", "competition": "1991 World Championships", "location": "Tokyo, Japan", "category": "world-championship" },
+      { "year": 1993, "title": "World Championship Gold", "competition": "1993 World Championships", "location": "Stuttgart, Germany", "category": "world-championship" },
+      { "year": 1995, "title": "World Championship Bronze", "competition": "1995 World Championships", "location": "Gothenburg, Sweden", "category": "world-championship" },
+      { "year": 1991, "title": "James E. Sullivan Award", "category": "honor" },
+      { "year": 1991, "title": "BBC Overseas Sports Personality of the Year", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicSilvers": 2,
+      "worldChampionshipGolds": 2,
+      "worldChampionshipBronzes": 1,
+      "usChampionships": 6,
+      "personalBests": {
+        "Long Jump": "8.95m",
+        "Long Jump (wind-aided)": "8.99m",
+        "100m": "10.45s"
+      }
+    },
+    "competitionHistory": [
+      { "year": 1988, "competition": "Seoul Olympics", "event": "Long Jump", "result": "8.49m", "place": 2, "medal": "silver" },
+      { "year": 1991, "competition": "Tokyo World Championships", "event": "Long Jump", "result": "8.95m WR", "place": 1, "medal": "gold" },
+      { "year": 1992, "competition": "Barcelona Olympics", "event": "Long Jump", "result": "8.64m", "place": 2, "medal": "silver" },
+      { "year": 1993, "competition": "Stuttgart World Championships", "event": "Long Jump", "result": "8.59m", "place": 1, "medal": "gold" },
+      { "year": 1995, "competition": "Gothenburg World Championships", "event": "Long Jump", "result": "8.29m", "place": 3, "medal": "bronze" },
+      { "year": 1996, "competition": "Atlanta Olympics", "event": "Long Jump", "result": "7.85m (groin injury)", "place": 5, "medal": null },
+      { "year": 2001, "competition": "Modesto Relays (comeback)", "event": "Long Jump", "result": "8.06m", "place": 1, "medal": null }
+    ]
+  },
+  {
+    "id": "ryan-crouser",
+    "slug": "ryan-crouser",
+    "name": "Ryan Crouser",
+    "nickname": null,
+    "photo": "/images/athletes/ryan-crouser.jpg",
+    "dateOfBirth": "1992-12-18",
+    "placeOfBirth": "Portland, Oregon, United States",
+    "nationality": "American",
+    "countryCode": "US",
+    "height": { "cm": 201, "ft": "6'7\"" },
+    "weight": { "kg": 145, "lbs": 320 },
+    "sport": "Track & Field",
+    "events": ["Shot Put", "Discus Throw"],
+    "status": "active",
+    "retiredYear": null,
+    "coach": "Self-coached",
+    "club": "Nike / University of Texas alumnus",
+    "social": {
+      "instagram": "https://instagram.com/ryancrouser",
+      "twitter": "https://twitter.com/ryancrouser",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ryan_Crouser"
+    },
+    "bio": "Ryan Crouser is an American shot putter and the only three-time Olympic gold medalist in the event (Rio 2016, Tokyo 2020, Paris 2024). Born in Portland, Oregon and raised in Boring, he comes from a family of throwers — his father Mitch was an alternate on the 1984 US Olympic discus team, and his uncles Brian and Dean were also high-level throwers. He attended Sam Barlow High School and the University of Texas at Austin, where he won four NCAA titles and earned degrees in economics and finance. He holds both the outdoor world record (23.56m, set May 2023) and the indoor world record (22.82m, January 2021), and is a three-time outdoor World Champion (2022, 2023, 2025). He pioneered the 'Crouser slide' technique that helped him reset the world record in 2023, becoming the first ever to throw past 77 feet. He eats roughly 5,000-5,500 calories per day to fuel training and is largely self-coached.",
+    "worldRecords": [
+      {
+        "event": "Shot Put (outdoor)",
+        "record": "23.56m",
+        "date": "2023-05-27",
+        "location": "Los Angeles, USA",
+        "competition": "USATF LA Grand Prix",
+        "status": "current"
+      },
+      {
+        "event": "Shot Put (indoor)",
+        "record": "22.82m",
+        "date": "2021-01-24",
+        "location": "Fayetteville, Arkansas, USA",
+        "competition": "American Track League",
+        "status": "current"
+      },
+      {
+        "event": "Shot Put (Olympic record)",
+        "record": "23.30m",
+        "date": "2021-08-05",
+        "location": "Tokyo, Japan",
+        "competition": "Tokyo 2020 Olympics",
+        "status": "current Olympic record"
+      }
+    ],
+    "awards": [
+      { "year": 2016, "title": "Olympic Gold Medal", "event": "Shot Put", "competition": "Rio 2016 Olympics", "location": "Rio de Janeiro, Brazil", "category": "olympic" },
+      { "year": 2020, "title": "Olympic Gold Medal", "event": "Shot Put", "competition": "Tokyo 2020 Olympics", "location": "Tokyo, Japan", "category": "olympic" },
+      { "year": 2024, "title": "Olympic Gold Medal", "event": "Shot Put", "competition": "Paris 2024 Olympics", "location": "Paris, France", "category": "olympic" },
+      { "year": 2019, "title": "World Championship Silver", "competition": "2019 World Championships", "location": "Doha, Qatar", "category": "world-championship" },
+      { "year": 2022, "title": "World Championship Gold", "competition": "2022 World Championships", "location": "Eugene, USA", "category": "world-championship" },
+      { "year": 2023, "title": "World Championship Gold (23.51m, championship record)", "competition": "2023 World Championships", "location": "Budapest, Hungary", "category": "world-championship" },
+      { "year": 2025, "title": "World Championship Gold", "competition": "2025 World Championships", "location": "Tokyo, Japan", "category": "world-championship" },
+      { "year": 2024, "title": "World Indoor Championship Gold", "category": "world-indoor" },
+      { "year": 2021, "title": "Track & Field News World Male Athlete of the Year", "category": "honor" },
+      { "year": 2021, "title": "Jesse Owens Award (USATF)", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicGolds": 3,
+      "worldChampionshipGolds": 3,
+      "worldChampionshipSilvers": 1,
+      "worldIndoorGolds": 1,
+      "ncaaTitles": 4,
+      "personalBests": {
+        "Shot Put": "23.56m",
+        "Shot Put Indoor": "22.82m",
+        "Discus": "63.90m"
+      }
+    },
+    "competitionHistory": [
+      { "year": 2016, "competition": "Rio Olympics", "event": "Shot Put", "result": "22.52m OR (at the time)", "place": 1, "medal": "gold" },
+      { "year": 2019, "competition": "Doha World Championships", "event": "Shot Put", "result": "22.90m", "place": 2, "medal": "silver" },
+      { "year": 2021, "competition": "US Olympic Trials", "event": "Shot Put", "result": "23.37m WR (at the time)", "place": 1, "medal": null },
+      { "year": 2021, "competition": "Tokyo Olympics", "event": "Shot Put", "result": "23.30m OR", "place": 1, "medal": "gold" },
+      { "year": 2022, "competition": "Eugene World Championships", "event": "Shot Put", "result": "22.94m", "place": 1, "medal": "gold" },
+      { "year": 2023, "competition": "USATF LA Grand Prix", "event": "Shot Put", "result": "23.56m WR", "place": 1, "medal": null },
+      { "year": 2023, "competition": "Budapest World Championships", "event": "Shot Put", "result": "23.51m (championship record)", "place": 1, "medal": "gold" },
+      { "year": 2024, "competition": "Paris Olympics", "event": "Shot Put", "result": "22.90m", "place": 1, "medal": "gold" },
+      { "year": 2025, "competition": "Tokyo World Championships", "event": "Shot Put", "result": "22.34m", "place": 1, "medal": "gold" }
+    ]
+  },
+  {
+    "id": "wayde-van-niekerk",
+    "slug": "wayde-van-niekerk",
+    "name": "Wayde van Niekerk",
+    "nickname": null,
+    "photo": "/images/athletes/wayde-van-niekerk.jpg",
+    "dateOfBirth": "1992-07-15",
+    "placeOfBirth": "Cape Town, South Africa",
+    "nationality": "South African",
+    "countryCode": "ZA",
+    "height": { "cm": 183, "ft": "6'0\"" },
+    "weight": { "kg": 75, "lbs": 165 },
+    "sport": "Track & Field",
+    "events": ["200m", "400m", "100m"],
+    "status": "active",
+    "retiredYear": null,
+    "coach": "Steven Swarts (stepfather, current); Ans Botha (2010-2021); Lance Brauman (2021-2024)",
+    "club": "University of the Free State (Bloemfontein) alumnus",
+    "social": {
+      "instagram": "https://instagram.com/waydedreamer",
+      "twitter": "https://twitter.com/waydedreamer",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wayde_van_Niekerk"
+    },
+    "bio": "Wayde van Niekerk is a South African sprinter who holds the world and Olympic records for the 400m. Born premature in Cape Town and requiring blood transfusions as an infant, he was raised in Bloemfontein where he met long-time coach Ans Botha at the University of the Free State. At the 2016 Rio Olympics, running from the disadvantaged lane 8, he ran a stunning 43.03s to break Michael Johnson's 17-year-old world record and win Olympic gold. He defended his 400m world title in 2017 and added a 200m silver, making him the first South African to win two individual sprint medals at a single World Championships. In 2017 he became the only sprinter ever to run sub-10 (100m), sub-20 (200m), sub-31 (300m) and sub-44 (400m). A torn ACL from a celebrity rugby match in October 2017 derailed his career. He has been working back to form, splitting from Botha to train in Florida (2021-2024), and now under his stepfather Steven Swarts. He is a Christian, married to Chesney Campbell since 2017, and a cousin of Springbok rugby star Cheslin Kolbe.",
+    "worldRecords": [
+      {
+        "event": "400m",
+        "record": "43.03s",
+        "date": "2016-08-14",
+        "location": "Rio de Janeiro, Brazil",
+        "competition": "Rio 2016 Olympics",
+        "status": "current"
+      },
+      {
+        "event": "300m (world best)",
+        "record": "30.81s",
+        "date": "2017-06-28",
+        "location": "Ostrava, Czech Republic",
+        "competition": "Golden Spike",
+        "status": "current world best"
+      }
+    ],
+    "awards": [
+      { "year": 2016, "title": "Olympic Gold Medal", "event": "400m", "competition": "Rio 2016 Olympics", "location": "Rio de Janeiro, Brazil", "category": "olympic" },
+      { "year": 2015, "title": "World Championship Gold", "event": "400m", "competition": "2015 World Championships", "location": "Beijing, China", "category": "world-championship" },
+      { "year": 2017, "title": "World Championship Gold", "event": "400m", "competition": "2017 World Championships", "location": "London, GBR", "category": "world-championship" },
+      { "year": 2017, "title": "World Championship Silver", "event": "200m", "competition": "2017 World Championships", "location": "London, GBR", "category": "world-championship" },
+      { "year": 2014, "title": "Commonwealth Games Silver (400m)", "competition": "2014 Glasgow Commonwealth Games", "location": "Glasgow, Scotland", "category": "commonwealth" },
+      { "year": 2016, "title": "ANOC Best Male Athlete of Rio 2016", "category": "honor" },
+      { "year": 2017, "title": "Laureus World Breakthrough of the Year", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicGolds": 1,
+      "worldChampionshipGolds": 2,
+      "worldChampionshipSilvers": 1,
+      "personalBests": {
+        "100m": "9.94s",
+        "200m": "19.84s",
+        "300m": "30.81s",
+        "400m": "43.03s"
+      }
+    },
+    "competitionHistory": [
+      { "year": 2013, "competition": "Moscow World Championships", "event": "400m", "result": "DNF in heats", "place": null, "medal": null },
+      { "year": 2014, "competition": "Glasgow Commonwealth Games", "event": "400m", "result": "44.68s", "place": 2, "medal": "silver" },
+      { "year": 2015, "competition": "Beijing World Championships", "event": "400m", "result": "43.48s NR", "place": 1, "medal": "gold" },
+      { "year": 2016, "competition": "Rio Olympics", "event": "400m", "result": "43.03s WR", "place": 1, "medal": "gold" },
+      { "year": 2017, "competition": "London World Championships", "event": "400m", "result": "43.98s", "place": 1, "medal": "gold" },
+      { "year": 2017, "competition": "London World Championships", "event": "200m", "result": "20.11s", "place": 2, "medal": "silver" },
+      { "year": 2021, "competition": "Tokyo Olympics", "event": "400m", "result": "Eliminated in semi-final", "place": null, "medal": null },
+      { "year": 2022, "competition": "Eugene World Championships", "event": "400m", "result": "44.97s", "place": 5, "medal": null },
+      { "year": 2024, "competition": "Paris Olympics", "event": "200m", "result": "Eliminated in semi-final", "place": null, "medal": null }
+    ]
+  },
+  {
+    "id": "david-rudisha",
+    "slug": "david-rudisha",
+    "name": "David Lekuta Rudisha, MBS",
+    "nickname": null,
+    "photo": "/images/athletes/david-rudisha.jpg",
+    "dateOfBirth": "1988-12-17",
+    "placeOfBirth": "Kilgoris, Narok County, Kenya",
+    "nationality": "Kenyan",
+    "countryCode": "KE",
+    "height": { "cm": 190, "ft": "6'3\"" },
+    "weight": { "kg": 76, "lbs": 168 },
+    "sport": "Track & Field",
+    "events": ["800m", "400m", "600m"],
+    "status": "retired",
+    "retiredYear": 2017,
+    "coach": "Brother Colm O'Connell",
+    "club": "St. Patrick's High School Iten / Athletics Kenya",
+    "social": {
+      "wikipedia": "https://en.wikipedia.org/wiki/David_Rudisha"
+    },
+    "bio": "David Lekuta Rudisha is a retired Kenyan middle-distance runner who holds the world and Olympic records in the 800m. A member of the Maasai community, he was born in Kilgoris in the Rift Valley as the sixth of seven children. His father Daniel Rudisha won 4x400m relay silver for Kenya at the 1968 Mexico City Olympics, and his mother Naomi was a 400m hurdler. Originally a decathlete and 200/400m sprinter, he was redirected to the 800m by Irish missionary coach Brother Colm O'Connell at St. Patrick's High School in Iten. He won the World Junior 800m title in 2006. In Berlin on 22 August 2010, he broke Wilson Kipketer's 13-year-old world record with 1:41.09, and the following week lowered it to 1:41.01. His defining moment came at the 2012 London Olympics, where he ran 1:40.91 from gun to tape — the first sub-1:41 ever, and called by Sebastian Coe 'the most extraordinary piece of running I have ever seen.' He defended his Olympic title at Rio 2016, becoming the first man since Peter Snell (1964) to retain the 800m crown. Two-time World Champion (2011, 2015). He is married to Lizzy Naanyu and is a fan of Arsenal F.C.",
+    "worldRecords": [
+      {
+        "event": "800m",
+        "record": "1:40.91",
+        "date": "2012-08-09",
+        "location": "London, Great Britain",
+        "competition": "2012 London Olympics",
+        "status": "current"
+      },
+      {
+        "event": "800m (previous WR)",
+        "record": "1:41.01",
+        "date": "2010-08-29",
+        "location": "Rieti, Italy",
+        "competition": "Rieti Diamond League",
+        "status": "former (broken by himself)"
+      },
+      {
+        "event": "800m (first WR)",
+        "record": "1:41.09",
+        "date": "2010-08-22",
+        "location": "Berlin, Germany",
+        "competition": "ISTAF Berlin",
+        "status": "former (broken by himself)"
+      }
+    ],
+    "awards": [
+      { "year": 2012, "title": "Olympic Gold Medal", "event": "800m", "competition": "2012 London Olympics", "location": "London, GBR", "category": "olympic" },
+      { "year": 2016, "title": "Olympic Gold Medal", "event": "800m", "competition": "2016 Rio Olympics", "location": "Rio de Janeiro, Brazil", "category": "olympic" },
+      { "year": 2011, "title": "World Championship Gold", "event": "800m", "competition": "2011 World Championships", "location": "Daegu, South Korea", "category": "world-championship" },
+      { "year": 2015, "title": "World Championship Gold", "event": "800m", "competition": "2015 World Championships", "location": "Beijing, China", "category": "world-championship" },
+      { "year": 2014, "title": "Commonwealth Games Silver (800m)", "competition": "2014 Glasgow Commonwealth Games", "location": "Glasgow, Scotland", "category": "commonwealth" },
+      { "year": 2010, "title": "Diamond League Final Winner (800m)", "category": "diamond-league" },
+      { "year": 2011, "title": "Diamond League Final Winner (800m)", "category": "diamond-league" },
+      { "year": 2010, "title": "IAAF World Athlete of the Year", "category": "honor" },
+      { "year": 2012, "title": "ANOC Best Male Athlete of London 2012", "category": "honor" },
+      { "year": 2012, "title": "Moran of the Order of the Burning Spear (MBS) — awarded by the Government of Kenya", "category": "honor" }
+    ],
+    "careerStats": {
+      "olympicGolds": 2,
+      "worldChampionshipGolds": 2,
+      "diamondLeagueFinalWins": 2,
+      "personalBests": {
+        "400m": "45.15s",
+        "600m": "1:13.10",
+        "800m": "1:40.91"
+      }
+    },
+    "competitionHistory": [
+      { "year": 2006, "competition": "Beijing World Junior Championships", "event": "800m", "result": "1:47.40", "place": 1, "medal": "gold" },
+      { "year": 2010, "competition": "ISTAF Berlin", "event": "800m", "result": "1:41.09 WR", "place": 1, "medal": null },
+      { "year": 2010, "competition": "Rieti Diamond League", "event": "800m", "result": "1:41.01 WR", "place": 1, "medal": null },
+      { "year": 2011, "competition": "Daegu World Championships", "event": "800m", "result": "1:43.91", "place": 1, "medal": "gold" },
+      { "year": 2012, "competition": "London Olympics", "event": "800m", "result": "1:40.91 WR", "place": 1, "medal": "gold" },
+      { "year": 2014, "competition": "Glasgow Commonwealth Games", "event": "800m", "result": "1:45.48", "place": 2, "medal": "silver" },
+      { "year": 2015, "competition": "Beijing World Championships", "event": "800m", "result": "1:45.84", "place": 1, "medal": "gold" },
+      { "year": 2016, "competition": "Rio Olympics", "event": "800m", "result": "1:42.15", "place": 1, "medal": "gold" }
+    ]
+  }
+]
